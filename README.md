@@ -6,8 +6,3 @@ Hi, I’ m Joe, an engineer specializing in fault-tolerant applications and dist
   - Linux (mostly RHEL + Ubuntu these days)
   - IaC (Terraform, Bicep, Ansible)
   - CI/CD Tooling (ArgoCD, Flux, Spinnaker, JFrog, GitHub Actions, Jenkins, etc.)
-
-  
-
-![Blog](https://img.shields.io/website?style=flat&labelColor=0f81c2&label=Blog&url=https://blog.kleinsorge.dev)
-![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/joekleinsorge)
